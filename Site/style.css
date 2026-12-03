@@ -1,0 +1,13 @@
+div{display:flex}
+
+.banner{
+    flex: 1;
+  text-align: center;
+  padding:10px;
+}
+
+img{width: 300;}
+h1{
+    width: 1300px;
+    font-size: 100px;
+}
