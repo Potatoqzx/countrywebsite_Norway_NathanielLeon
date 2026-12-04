@@ -6,7 +6,7 @@ div{display:flex}
   padding:10px;
 }
 
-img{width: 300;}
+.banner img{width: 300;}
 h1{
     width: 1300px;
     font-size: 100px;
