@@ -74,3 +74,24 @@ h2{
   font-size: 20px;
 }
 
+.pic img{
+  padding: 10px;
+   width: 1000;
+}
+
+.vikings{
+  background-color: brown;
+  align-items: center;
+}
+
+.vikings img{
+  padding:10px;
+  width: 1000px;
+
+
+}
+
+.vikings p{
+  padding: 10px;
+  flex: 1;
+}
