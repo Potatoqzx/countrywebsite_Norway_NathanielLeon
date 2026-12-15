@@ -74,19 +74,44 @@ h2{
   font-size: 20px;
 }
 
-.pic img{
+.pic div{
+  padding: 125px;
+  flex: 1;
+  align-items: center;
+}
+
+
+
+.first{
+  background-color: rgb(20, 20, 187);
+  flex: 1;
+}
+
+
+.first img{flex: 1;}
+.first h2{flex: 4;}
+
+
+.gods{
+  color: rgb(255, 196, 0);
+  padding: 10x;
+  background-color: brown;
+  align-items: center;
+}
+.gods img{
   padding: 10px;
-   width: 1000;
+  width: 500px;
 }
 
 .vikings{
+  color: rgb(255, 196, 0);
   background-color: brown;
   align-items: center;
 }
 
 .vikings img{
   padding:10px;
-  width: 1000px;
+  width: 800px;
 
 
 }
