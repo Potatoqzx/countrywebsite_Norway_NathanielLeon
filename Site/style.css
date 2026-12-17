@@ -121,6 +121,48 @@ h2{
   flex: 1;
 }
 
+
+.container {
+  flex: 2;
+}
+
+.container img{
+  height: 300px;
+
+}
+
+.container2 {
+  flex: 1;
+}
+
+.container2 img{
+  height: 300px;
+}
+
+.container3 {
+  flex: 2;
+}
+
+.container3 img{
+  height: 300px;
+}
+
+.container4 {
+  flex: 2;
+}
+
+.container4 img{
+  height: 400px;
+}
+
+.container5 {
+  flex: 3;
+}
+
+.container5 img{
+  height: 400px;
+}
+
 .overlay {
   opacity: 0;
   position: absolute;
@@ -225,4 +267,80 @@ h2{
   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
   text-decoration: underline;
   color: blue;
+}
+
+
+.trom img{
+  height: 500px;
+  width: 400px;
+}
+
+.northern{
+  flex: 1;
+}
+
+.northtalk{
+  flex: 2;
+  text-align: center;
+  align-items: center;
+}
+
+.aleson img{
+  height: 500px;
+  width: 400px;
+}
+
+.ale{
+  flex: 1;
+}
+
+.son{
+  flex: 2;
+  text-align: center;
+  align-items: center;
+}
+
+.thefjords img{
+  height: 500px;
+  width: 400px;
+}
+
+.the{
+  flex: 1;
+}
+
+.fjords{
+  flex: 2;
+  text-align: center;
+  align-items: center;
+}
+
+.nationalpark img{
+  height: 500px;
+  width: 400px;
+}
+
+.national{
+  flex: 1;
+}
+
+.park{
+  flex: 2;
+  text-align: center;
+  align-items: center;
+}
+
+.trollbunga img{
+  height: 500px;
+  width: 400px;
+}
+
+.troll{
+  flex: 1;
+}
+
+.bunga{
+  flex: 2;
+  text-align: center;
+  align-items: center;
 }
