@@ -94,6 +94,7 @@ h2{
 
 .gods{
   color: rgb(255, 196, 0);
+  border: 5px solid black;
   padding: 10x;
   background-color: brown;
   align-items: center;
@@ -104,6 +105,7 @@ h2{
 }
 
 .vikings{
+  border: 5px solid black;
   color: rgb(255, 196, 0);
   background-color: brown;
   align-items: center;
@@ -121,22 +123,25 @@ h2{
   flex: 1;
 }
 
+.sec2 {
+  padding: 200px;
+}
 
 .container {
   flex: 2;
 }
 
 .container img{
-  height: 300px;
+  height: 350px;
 
 }
 
 .container2 {
-  flex: 1;
+  flex: 2;
 }
 
 .container2 img{
-  height: 300px;
+  height: 350px;
 }
 
 .container3 {
@@ -144,7 +149,7 @@ h2{
 }
 
 .container3 img{
-  height: 300px;
+  height: 350px;
 }
 
 .container4 {
@@ -161,6 +166,7 @@ h2{
 
 .container5 img{
   height: 400px;
+  width:700px;
 }
 
 .overlay {
