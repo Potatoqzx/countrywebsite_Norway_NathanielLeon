@@ -282,11 +282,11 @@ h2{
 }
 
 .northern{
-  flex: 1;
+  flex: .5;
 }
 
 .northtalk{
-  flex: 2;
+  flex: 2.5;
   text-align: center;
   align-items: center;
 }
@@ -297,11 +297,11 @@ h2{
 }
 
 .ale{
-  flex: 1;
+  flex: .5;
 }
 
 .son{
-  flex: 2;
+  flex: 2.5;
   text-align: center;
   align-items: center;
 }
@@ -312,11 +312,11 @@ h2{
 }
 
 .the{
-  flex: 1;
+  flex: .5;
 }
 
 .fjords{
-  flex: 2;
+  flex: 2.5;
   text-align: center;
   align-items: center;
 }
@@ -327,11 +327,11 @@ h2{
 }
 
 .national{
-  flex: 1;
+  flex: .5;
 }
 
 .park{
-  flex: 2;
+  flex: 2.5;
   text-align: center;
   align-items: center;
 }
